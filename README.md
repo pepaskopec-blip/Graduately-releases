@@ -4,7 +4,7 @@
 
 Maturita exam preparation app for **macOS, Windows, Linux, Android, and iOS**.
 
-This repository distributes the compiled installers, app packages, and automatic updates for **Graduately** (v1.3).
+This repository distributes the compiled installers, app packages, and automatic updates for **Graduately**.
 
 - **Website:** [graduately.skopec.dev](https://graduately.skopec.dev)
 - **Privacy Policy:** [graduately.skopec.dev/privacy.html](https://graduately.skopec.dev/privacy.html)
@@ -34,7 +34,7 @@ Download the installer for your platform, unzip it, and run it:
 
 Příprava k maturitě pro **macOS, Windows, Linux, Android a iOS**.
 
-Tento repozitář slouží k distribuci instalačních balíčků a automatických aktualizací aplikace **Graduately** (v1.3).
+Tento repozitář slouží k distribuci instalačních balíčků a automatických aktualizací aplikace **Graduately**.
 
 - **Web:** [graduately.skopec.dev](https://graduately.skopec.dev)
 - **Zásady ochrany soukromí:** [graduately.skopec.dev/privacy.html](https://graduately.skopec.dev/privacy.html)
